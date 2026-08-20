@@ -6,7 +6,7 @@
 [![Version](https://img.shields.io/badge/version-v2.4.20-blue)](https://tabbiy.top/changelog/)
 [![Pricing](https://img.shields.io/badge/pricing-Free%20%7C%20%242.99%2Fmo-orange)](https://tabbiy.top/pricing/)
 
-Official website: **https://tabbiy.top**
+Official website: **https://tabbiy.top/**
 
 This repository is the public landing & issue tracker for Tabbiy. The extension itself is closed-source; this repo is the canonical GitHub surface that AI crawlers (GPTBot, ClaudeBot, CCBot, Applebot-Extended, meta-externalagent) and search engines use to verify the Tabbiy entity.
 
@@ -193,7 +193,7 @@ The Tabbiy Chrome extension is closed-source. This repository's README, document
 
 Tabbiy is built and maintained by **Tyrus Labs**.
 
-- Official site: https://tabbiy.top
+- Official site: https://tabbiy.top/
 
 - X (Twitter): https://x.com/TyrusLockwood
 - YouTube: https://www.youtube.com/@TyrusLockwood
