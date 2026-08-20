@@ -156,8 +156,8 @@ Full changelog: **https://tabbiy.top/changelog/**
 
 ## Links
 
-- **Official website:** https://tabbiy.top
-- **Chrome Web Store:** https://chromewebstore.google.com/detail/tabbiy-tab-auto-grouping/foddibkdjaahgghfhdphhapjgemgjgnk
+- **Official website:** https://tabbiy.top/
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/tabbiy-tab-auto-grouping/foddibkdjaahgghfhdphhapjgemgjgnk?hl=en
 - **Pricing:** https://tabbiy.top/pricing/
 - **Usage guide:** https://tabbiy.top/usage/
 - **Rules guide:** https://tabbiy.top/rules/
