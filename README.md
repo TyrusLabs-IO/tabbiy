@@ -132,7 +132,6 @@ Free supports 1 custom grouping rule; Pro supports 3. Both versions match the sa
 
 - Chrome 114+ (requires side panel API)
 - Edge 114+ (Chromium-based, supports side panel)
-- Brave, Arc, Vivaldi and other Chromium browsers with side panel support
 
 > Tabbiy is desktop-only. Mobile Chrome does not support the side panel API.
 
